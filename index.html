@@ -224,8 +224,8 @@
     <header>
       <h1>Privacy Policy for Brevira — Article Summarizer</h1>
       <div class="meta-box">
-        <div><strong>Effective Date:</strong> October 30, 2026</div>
-        <div><strong>Extension Version:</strong> 0.1.2</div>
+        <div><strong>Effective Date:</strong> December 2, 2026</div>
+        <div><strong>Extension Version:</strong> 0.1.3</div>
         <div><strong>Contact:</strong> <a href="mailto:support@brevira.app">support@brevira.app</a></div>
         <div><strong>Hosting URL:</strong> <a href="https://pranavchikanis.github.io/brevira-privacy-policy/">https://pranavchikanis.github.io/brevira-privacy-policy/</a></div>
         <div><strong>Repository:</strong> <a href="https://github.com/Pranavchikanis/brevira-privacy-policy">https://github.com/Pranavchikanis/brevira-privacy-policy</a></div>
@@ -234,34 +234,34 @@
 
     <main>
       <aside class="callout" aria-label="Summary for Readers">
-        <p><strong>Summary for Readers:</strong> Brevira is an on-device reading assistant. When you choose to summarize a web article, the extension extracts the article text and processes it entirely on your computer using Chrome's built-in artificial intelligence (Gemini Nano). Brevira does not transmit your articles, summaries, URLs, or browsing history to external servers, third-party AI clouds, or analytics providers. When you intentionally use optional external actions (such as sharing the extension link, sending feedback via email, or joining our community Discord), those actions are initiated solely by you and transmit only the standard information needed for those external communications.</p>
+        <p><strong>Summary for Readers:</strong> Brevira is an on-device reading assistant. When you choose to summarize or simplify web text, the extension extracts the text and processes it entirely on your computer using either Chrome's built-in artificial intelligence (Gemini Nano) or Brevira's automatic local extractive fallback (TF-IDF). Brevira does not transmit your articles, highlighted passages, summaries, URLs, or browsing history to external servers, third-party AI clouds, or analytics providers. On initial install and uninstall, Brevira opens static, parameter-free pages on <a href="https://www.brevira.app/welcome">https://www.brevira.app/welcome</a> and <a href="https://www.brevira.app/goodbye">https://www.brevira.app/goodbye</a> without sending any extension data, install IDs, or tracking tokens. When you intentionally use optional external actions (such as sharing the extension link, sending feedback via email, submitting the optional exit survey on <code>/goodbye</code>, or joining our community Discord), those actions are initiated solely by you and remain completely separate from the zero-data extension.</p>
       </aside>
 
       <section>
         <h2>1. Scope and Purpose</h2>
-        <p>This Privacy Policy explains how the <strong>Brevira — Article Summarizer</strong> Chrome browser extension (&ldquo;Brevira&rdquo;, &ldquo;the extension&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) handles information when you install and use the extension.</p>
-        <p>Brevira is designed to help you read and digest long-form web articles (such as news reports, essays, blog posts, and research papers) by generating structured key-point summaries within Google Chrome's native Side Panel.</p>
-        <p>This policy applies strictly to the Brevira browser extension. It does not apply to third-party websites you visit, nor does it govern Google Chrome's underlying browser operations or third-party platforms (such as your email provider or Discord).</p>
+        <p>This Privacy Policy explains how the <strong>Brevira — Article Summarizer</strong> browser extension (&ldquo;Brevira&rdquo;, &ldquo;the extension&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) handles information when you install and use the extension.</p>
+        <p>Brevira is designed to help you read and digest long-form web articles (such as news reports, essays, blog posts, and research papers) by generating structured key-point summaries within the browser's native Side Panel and providing in-place text simplification for highlighted paragraphs.</p>
+        <p>This policy applies strictly to the Brevira browser extension. It does not apply to third-party websites you visit, nor does it govern underlying browser operations (Chrome, Brave, or Edge) or independent third-party platforms (such as your email provider or Discord). Optional feedback you voluntarily submit on <code>https://www.brevira.app/goodbye</code> or send via email is initiated by you outside the extension's zero-data processing boundary.</p>
       </section>
 
       <section>
         <h2>2. Information Accessed and Processed</h2>
-        <p>Brevira only accesses webpage content when you explicitly initiate an action (by clicking the Brevira toolbar icon or clicking the &ldquo;Summarize Article&rdquo; button in the side panel).</p>
+        <p>Brevira only accesses webpage content when you explicitly initiate an action (by clicking the Brevira toolbar icon, clicking the &ldquo;Summarize Article&rdquo; button in the side panel, or highlighting text and triggering the Brevira Simplify floating popup).</p>
         <p>When invoked, the extension accesses and processes the following information locally from the active browser tab:</p>
         <ul>
-          <li><strong>Article Content:</strong> The primary narrative text of the webpage, isolated from peripheral website elements such as advertisements, navigation menus, sidebars, and comments.</li>
+          <li><strong>Article Content &amp; Highlighted Selections:</strong> Either the primary narrative text of the webpage (isolated from peripheral website elements such as advertisements, navigation menus, sidebars, and comments) or the specific paragraph you highlight when using Floating Context Simplifier.</li>
           <li><strong>Article Metadata:</strong>
             <ul>
               <li>The document or article title.</li>
               <li>The author byline (if provided in the webpage markup).</li>
               <li>The article excerpt or description (if provided).</li>
-              <li>The webpage URL and domain name (used strictly to associate summaries with the corresponding tab and display the source website).</li>
+              <li>The webpage URL and domain name (used strictly locally to associate summaries with the corresponding tab, display the source website, or label summaries you choose to save to your local Vault).</li>
             </ul>
           </li>
           <li><strong>Processing Metrics:</strong> Operational diagnostics calculated locally in your browser, including character count, substantive heading count, section sampling mode, time-to-first-token, session creation duration, inference duration, and total processing duration. These metrics exist only in volatile memory and developer console output.</li>
-          <li><strong>Voluntarily Submitted Information:</strong> If you choose to contact the developer using the &ldquo;Send Feedback&rdquo; feature, you voluntarily transmit your email address and any text or contact details you choose to include in your message through your personal email client.</li>
+          <li><strong>Voluntarily Submitted Information:</strong> If you choose to contact the developer via email (<code>support@brevira.app</code>) or voluntarily submit the optional exit survey on <code>https://www.brevira.app/goodbye</code> after uninstalling, you transmit only the feedback fields and optional reply email you explicitly type and submit.</li>
         </ul>
-        <p>Brevira does <strong>not</strong> access your browsing history, bookmarks, passwords, form entries, cookies, personal account details, or content from tabs where you have not clicked the Brevira icon.</p>
+        <p>Brevira does <strong>not</strong> access your browsing history, bookmarks, passwords, form entries, cookies, personal account details, or content from tabs where you have not clicked the Brevira icon or invoked simplification.</p>
       </section>
 
       <section>
@@ -270,42 +270,41 @@
         <ol>
           <li><strong>Extraction:</strong> Determining whether a readable article exists on the active page and filtering out boilerplate elements.</li>
           <li><strong>Context Adaptation:</strong> Selecting an appropriate summary depth (short, medium, or long) based on the article's length and structural complexity.</li>
-          <li><strong>Summarization:</strong> Feeding the extracted text into Chrome's local AI model to generate concise, bulleted key points.</li>
-          <li><strong>Display &amp; Navigation:</strong> Presenting the structured summary, article metadata, and source preview inside Chrome's Side Panel alongside your active tab, and allowing you to toggle between the summary and extracted source view.</li>
-          <li><strong>Support Communications:</strong> If you send an email to <code>support@brevira.app</code>, your message is used solely to respond to your inquiry, troubleshoot reported bugs, or evaluate product suggestions.</li>
+          <li><strong>On-Device Summarization &amp; Simplification:</strong> Processing extracted text or highlighted passages locally using either Chrome's built-in on-device AI model (Gemini Nano) or, when built-in AI is unavailable or skipped, Brevira's automatic local extractive fallback (TF-IDF) to generate concise bulleted key points or plain summaries.</li>
+          <li><strong>Display, Navigation &amp; Local Vault:</strong> Presenting the structured summary, article metadata, and source preview inside the browser's Side Panel alongside your active tab, allowing you to toggle between views, and optionally saving summaries you choose to bookmark into your local on-device Vault.</li>
+          <li><strong>Support &amp; Exit Feedback Communications:</strong> If you send an email to <code>support@brevira.app</code> or voluntarily submit feedback via the <code>/goodbye</code> exit survey, your message is used solely to respond to your inquiry, troubleshoot reported bugs, or evaluate product improvements.</li>
         </ol>
         <p>We do not use your information for advertising, profiling, user tracking, marketing, automated decision-making, or any purpose unrelated to generating on-device summaries and supporting the extension.</p>
       </section>
 
       <section>
         <h2>4. Local On-Device Processing</h2>
-        <p>Brevira is built around an on-device architecture. All content extraction and AI inference occur locally on your physical machine:</p>
+        <p>Brevira is built around an on-device architecture. All content extraction, summarization, and text simplification occur locally on your physical machine:</p>
         <ul>
           <li><strong>Content Extraction:</strong> The webpage document is cloned locally in memory and parsed using Mozilla's open-source Readability library (<code>@mozilla/readability</code>). The live webpage DOM is never mutated or modified.</li>
           <li><strong>Content Truncation &amp; Proportional Sampling:</strong> To protect system stability and fit within local AI context limits (maximum 20,000 characters), long articles are sampled across major headings (<code>&lt;h2&gt;</code>, <code>&lt;h3&gt;</code>, <code>&lt;h4&gt;</code>) so that lead sections, core arguments, and conclusions are represented without sending data off-device.</li>
-          <li><strong>AI Inference:</strong> Summaries are generated using Google Chrome's native on-device Summarizer API (powered by Gemini Nano). The AI model runs locally on supported hardware without routing requests to external inference servers.</li>
-          <li><strong>Sanitization:</strong> Generated summaries and interface copy are converted from Markdown to HTML and sanitized locally using DOMPurify (<code>dompurify</code>) to ensure safe rendering in the side panel.</li>
+          <li><strong>On-Device AI &amp; Automatic Local Extractive Fallback:</strong> On compatible desktop hardware with Chrome's native Summarizer / Prompt APIs (Gemini Nano), inference runs locally inside the browser without external servers. Whenever built-in AI is unavailable (for example on unsupported hardware, unflagged browsers such as Brave or standard Edge setups, or when you choose &ldquo;Skip &amp; Summarize Locally&rdquo;), Brevira automatically switches to an instant, deterministic client-side TF-IDF extractive fallback—also running 100% locally in your browser with zero external requests.</li>
+          <li><strong>Sanitization:</strong> Generated summaries and interface copy are converted from Markdown to HTML and sanitized locally using DOMPurify (<code>dompurify</code>) to ensure safe rendering in the side panel, while Floating Context Simplifier renders inside an isolated Shadow DOM.</li>
         </ul>
         <p>No external cloud large language models (such as OpenAI, Anthropic, or remote Google cloud APIs) are connected to or used by Brevira.</p>
       </section>
 
       <section>
         <h2>5. Storage and Data Retention</h2>
-        <p>Brevira is designed with a minimal, ephemeral data footprint. It does <strong>not</strong> maintain a persistent history database, and it does not store your reading history across browser restarts.</p>
-        <p>The extension uses only temporary, session-scoped memory:</p>
+        <p>Brevira is designed with a minimal, local-only data footprint. By default, summaries are kept only in temporary, session-scoped memory—except when you explicitly choose to save a summary into your local Vault:</p>
         <ul>
           <li><strong>In-Memory Cache:</strong> While the Brevira side panel remains open, active summaries and extracted article structures are kept in volatile JavaScript memory (<code>Map</code> objects) so you can switch between tabs without losing progress.</li>
-          <li><strong>Session Storage (<code>sessionStorage</code>):</strong> Completed summaries are stored temporarily in browser session storage keyed by Chrome tab ID (<code>brevira_summary_[tabId]</code>). This allows Brevira to restore your summary if you switch to another tab and return during the same session.</li>
+          <li><strong>Session Storage (<code>sessionStorage</code>):</strong> Completed summaries are stored temporarily in browser session storage keyed by tab ID (<code>brevira_summary_[tabId]</code>). This allows Brevira to restore your summary if you switch to another tab and return during the same session.</li>
+          <li><strong>Optional Local Vault (IndexedDB):</strong> If you explicitly click &ldquo;Save to Vault&rdquo;, that article summary, title, and URL are saved strictly locally in your browser's IndexedDB (<code>BreviraVaultDB</code>). Vault records remain under your sole control on your device until you delete them or uninstall the extension, and are never uploaded or synced to any server.</li>
           <li><strong>Data Lifecycle &amp; Cleanup:</strong>
             <ul>
-              <li><strong>Background Worker Cleanup:</strong> When a tab is closed in Chrome, the background service worker listens to <code>chrome.tabs.onRemoved</code> and immediately purges that tab's authorization record and in-memory summary cache.</li>
-              <li><strong>Tab Summary Removal:</strong> When you click &ldquo;Summarize Another&rdquo; or trigger a fresh generation on an article, the previous summary for that tab is removed from both in-memory storage and <code>sessionStorage</code>.</li>
+              <li><strong>Background Worker Cleanup:</strong> When a tab is closed in the browser, the background service worker listens to <code>chrome.tabs.onRemoved</code> and immediately purges that tab's authorization record and in-memory summary cache.</li>
+              <li><strong>Tab Summary Removal:</strong> When you click &ldquo;Summarize Another&rdquo; or trigger a fresh generation on an article, the previous active summary for that tab is removed from both in-memory storage and <code>sessionStorage</code>.</li>
               <li><strong>Preservation of Extracted Context:</strong> Clicking &ldquo;Summarize Another&rdquo; or using &ldquo;Back to Summary&rdquo; intentionally retains the extracted article text in volatile memory so you can inspect source text or re-summarize without repeating extraction.</li>
-              <li><strong>Session Storage Lifecycle:</strong> Closing the side panel unloads the side panel UI document from memory. In Chromium, <code>sessionStorage</code> for an extension page may persist across side-panel openings during the same browser session. Brevira does not guarantee an exact browser-level cleanup time for temporary session storage, though stored summaries are cleared when explicitly removed (such as when re-summarizing) and are not intended to survive browser restarts.</li>
-              <li><strong>Zero Persistent Storage:</strong> Brevira does <strong>not</strong> declare or use permanent storage permissions (<code>chrome.storage.local</code>, <code>chrome.storage.sync</code>, <code>chrome.storage.session</code>, IndexedDB, or browser cookies).</li>
+              <li><strong>No Remote Sync, Cookies, or Tracking Storage:</strong> Brevira does <strong>not</strong> use browser cookies, remote databases, cross-device sync storage (<code>chrome.storage.sync</code>), or third-party cloud storage.</li>
             </ul>
           </li>
-          <li><strong>Support Email Storage and Retention:</strong> When users voluntarily send feedback to <code>support@brevira.app</code>, the developer receives their email address and message through the configured email service, Gmail. Support emails are retained in the Gmail account until the developer manually deletes them. They are not automatically deleted when an issue is resolved. Google, as the email service provider, handles email storage and deletion according to its applicable policies. These messages are used to respond to inquiries, investigate reported issues, and consider product suggestions. They are not used for advertising, profiling, or marketing campaigns.</li>
+          <li><strong>Support Email &amp; Optional Exit Survey Retention:</strong> When users voluntarily send email to <code>support@brevira.app</code> or submit the optional exit survey on <code>https://www.brevira.app/goodbye</code> (delivered to <code>support@brevira.app</code> via Web3Forms), the developer receives only the message and optional reply email the user intentionally entered. Support emails are retained in the developer's inbox until manually deleted, handled under the email provider's security policies, and used solely to respond to inquiries or improve Brevira—never for advertising, profiling, or marketing campaigns.</li>
         </ul>
       </section>
 
@@ -348,28 +347,38 @@
           </li>
         </ol>
 
-        <h3>Distinction from Google Chrome Browser Services</h3>
-        <p>While Brevira's extension code makes no background network requests, it operates inside Google Chrome. Standard browser-level network traffic may occur independently:</p>
+        <h3>Install &amp; Uninstall Lifecycle Pages (<code>/welcome</code> and <code>/goodbye</code>)</h3>
+        <p>Brevira registers two static, parameter-free web pages strictly for basic onboarding and optional uninstall feedback:</p>
         <ul>
-          <li><strong>AI Model Download:</strong> If Chrome's on-device AI model (Gemini Nano) has not yet been downloaded, Chrome downloads the model components directly from Google update servers. This download is managed entirely by Google Chrome's background updater; Brevira only monitors download percentage events to update its UI progress bar.</li>
-          <li><strong>Browser Services:</strong> Google Chrome communicates with Google servers according to your general Chrome settings (e.g. extension safety checks, browser updates, and Google account sync). Brevira has no access to or control over Chrome's browser-level telemetry.</li>
+          <li><strong>Initial Install Onboarding (<code>https://www.brevira.app/welcome</code>):</strong> Opened once when you first install the extension (never on updates) to show a short quickstart guide and local interactive sample article.</li>
+          <li><strong>Optional Uninstall Exit Survey (<code>https://www.brevira.app/goodbye</code>):</strong> Registered via <code>chrome.runtime.setUninstallURL</code> so your browser opens this static page if you uninstall Brevira.</li>
+          <li><strong>Zero Extension Data or Identifiers Transmitted:</strong> Both URLs are completely static and parameter-free&mdash;Brevira appends no query parameters, install IDs, version numbers, article content, or tracking tokens, and neither page uses analytics, cookies, or tracking pixels.</li>
+          <li><strong>Voluntary User-Initiated Survey Submission:</strong> Submitting feedback on <code>/goodbye</code> is entirely optional and initiated solely by you in your web browser outside the extension&rsquo;s zero-data operation. Any response you choose to send is transmitted directly to <a href="mailto:support@brevira.app">support@brevira.app</a> via Web3Forms (or your own email client via <code>mailto:</code>).</li>
+        </ul>
+
+        <h3>Distinction from Google Chrome Browser Services</h3>
+        <p>While Brevira's extension code makes no background data transfers, it operates inside your browser (Chrome, Brave, or Edge). Standard browser-level network traffic may occur independently:</p>
+        <ul>
+          <li><strong>Optional On-Device AI Model Download:</strong> On supported browsers using Gemini Nano, if Chrome's on-device AI model has not yet been downloaded and you choose to download it, Chrome fetches the model components directly from Google update servers. This download is managed entirely by Chrome's updater; Brevira only monitors progress percentage events to update its UI progress bar.</li>
+          <li><strong>Browser Services:</strong> Google Chrome communicates with Google servers according to your general Chrome settings (e.g. extension safety checks, browser updates, and Google account sync). Brevira has no access to or control over browser-level telemetry.</li>
         </ul>
       </section>
 
       <section>
-        <h2>7. AI Model Download and System Requirements</h2>
-        <p>Brevira relies on Chrome's built-in on-device AI capabilities.</p>
+        <h2>7. AI Model Download, Automatic Local Fallback &amp; System Requirements</h2>
+        <p>Brevira supports Chrome's built-in on-device AI capabilities when available, and includes a built-in client-side extractive fallback so you can summarize on any desktop browser immediately:</p>
         <ul>
-          <li><strong>First-Time Setup:</strong> If Chrome's on-device AI model (Gemini Nano) is not already present on your computer, Chrome must download the model components from Google's update servers before Brevira can generate summaries.</li>
-          <li><strong>Storage Requirement:</strong> The initial model setup requires an active internet connection and sufficient local disk storage (Chrome requires at least 22 GB of free space on the volume hosting your Chrome profile to install the model).</li>
-          <li><strong>Chrome-Managed Download:</strong> The download is initiated via Chrome's native Summarizer API and handled entirely by Google Chrome. Brevira does not host, distribute, or download the model binary directly.</li>
-          <li><strong>Subsequent Operation:</strong> Once installed by Chrome, summarization runs 100% locally on your hardware.</li>
+          <li><strong>Zero-Friction Extractive Fallback:</strong> If Chrome's built-in AI is unavailable, unsupported on your device/browser, or you click &ldquo;Skip &amp; Summarize Locally&rdquo;, Brevira generates extractive summaries immediately on-device using TF-IDF scoring with no model download required.</li>
+          <li><strong>Optional First-Time Gemini Nano Setup:</strong> On compatible desktop hardware where you choose to use Chrome's native AI model and it is not already present, Chrome downloads the model components from Google's update servers before generative inference runs.</li>
+          <li><strong>Storage Requirement (Gemini Nano Only):</strong> Chrome's optional Gemini Nano model setup requires an active internet connection and sufficient local disk storage (Chrome requires at least 22 GB of free space on the volume hosting your profile to install the model). No extra storage is required for the local TF-IDF fallback.</li>
+          <li><strong>Chrome-Managed Download:</strong> When triggered via Chrome's native Summarizer API, the download is handled entirely by Google Chrome. Brevira does not host, distribute, or download the model binary directly.</li>
+          <li><strong>Local Execution:</strong> Both Gemini Nano inference and Brevira's TF-IDF fallback run 100% locally on your hardware.</li>
         </ul>
       </section>
 
       <section>
         <h2>8. Extension Permissions and Justifications</h2>
-        <p>In compliance with the Chrome Web Store policy of permission minimization, Brevira requests only three scoped permissions:</p>
+        <p>In compliance with Chrome Web Store permission minimization principles, Brevira requests only four scoped API permissions:</p>
         
         <div class="table-wrapper">
           <table>
@@ -393,24 +402,29 @@
               </tr>
               <tr>
                 <td><code>sidePanel</code></td>
-                <td>Grants access to Chrome's native Side Panel API.</td>
-                <td>Allows Brevira to display the reading interface, model status, and generated summaries in a persistent panel alongside the webpage without cluttering the page itself.</td>
+                <td>Grants access to the browser's native Side Panel API.</td>
+                <td>Allows Brevira to display the reading interface, model status, Vault, and generated summaries in a persistent panel alongside the webpage without cluttering the page itself.</td>
+              </tr>
+              <tr>
+                <td><code>unlimitedStorage</code></td>
+                <td>Prevents quota eviction of locally stored IndexedDB records.</td>
+                <td>Allows summaries you intentionally save to your on-device Vault (<code>BreviraVaultDB</code>) to persist reliably on your local computer without network access or remote syncing.</td>
               </tr>
             </tbody>
           </table>
         </div>
 
-        <p>Brevira deliberately avoids broad host permissions (such as <code>&lt;all_urls&gt;</code> or <code>https://*/*</code>) and does not request background data storage, webRequest, or identity permissions.</p>
+        <p>Brevira deliberately avoids host permissions in <code>permissions</code> (such as <code>&lt;all_urls&gt;</code> or <code>https://*/*</code>) for background tab scraping and does not request <code>webRequest</code>, <code>cookies</code>, or <code>identity</code> permissions. Its lightweight content script listens locally in your active tab solely for text selection when you choose to use Floating Context Simplifier.</p>
       </section>
 
       <section>
         <h2>9. Chrome Web Store User Data Policy &amp; Limited Use Compliance</h2>
         <p>Brevira complies fully with the <strong>Chrome Web Store User Data Policy</strong>, including its <strong>Limited Use</strong> requirements:</p>
         <ol>
-          <li><strong>Permitted Use:</strong> Brevira only uses information accessed from your browser to provide its primary user-facing feature: extracting and summarizing long-form articles in Chrome's side panel.</li>
-          <li><strong>No Data Transfers:</strong> We do not transfer, transmit, or disclose user data to third parties, except when you explicitly initiate an external action (such as opening the Discord invitation or dispatching an email to our support address through your email client).</li>
+          <li><strong>Permitted Use:</strong> Brevira only uses information accessed from your browser to provide its primary user-facing feature: extracting, simplifying, and summarizing web articles locally.</li>
+          <li><strong>No Data Transfers:</strong> The extension itself never transfers, transmits, or discloses user data to third parties or external servers. Optional external actions&mdash;such as opening the Discord invitation, sending an email via your email client, or submitting the optional exit feedback form on <code>https://www.brevira.app/goodbye</code>&mdash;are strictly voluntary and initiated solely by you outside the extension.</li>
           <li><strong>No Advertising or Monetization:</strong> We never use, sell, or transfer your webpage content, summaries, or metadata for advertising, retargeting, promotional campaigns, or credit assessment.</li>
-          <li><strong>No AI Model Training:</strong> Your webpage content and generated summaries are processed strictly in volatile memory and are never used to train generalized artificial intelligence or machine learning models.</li>
+          <li><strong>No AI Model Training:</strong> Your webpage content and generated summaries are processed strictly locally on your device and are never used to train generalized artificial intelligence or machine learning models.</li>
         </ol>
       </section>
 
@@ -428,7 +442,7 @@
               <li>Closing a browser tab prompts the background service worker to purge that tab's authorization and cache entries.</li>
             </ul>
           </li>
-          <li><strong>Disabling or Removing:</strong> You can disable or uninstall Brevira at any time via Chrome's extension management page (<code>chrome://extensions</code>). Removing the extension deletes all extension code from your browser.</li>
+          <li><strong>Disabling or Removing:</strong> You can disable or uninstall Brevira at any time via your browser's extension management page (<code>chrome://extensions</code>). Deleting saved Vault entries or removing the extension deletes all extension code and local extension storage from your browser.</li>
         </ul>
         <h3>User Data Rights</h3>
         <p>You have the right to access, rectify, or request deletion of your personal data. To exercise these rights, or to submit a formal data request, please contact our support team at support@brevira.app. We will respond to all legitimate requests within the legally required timeframe.</p>
